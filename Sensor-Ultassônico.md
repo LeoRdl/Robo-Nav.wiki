@@ -7,9 +7,9 @@ O sensor ultrassônico HC-SR04 mede a distância até um objeto usando ondas son
 
 ## Como o processo acontece
 
-*Disparo do som. O microcontrolador (como um Arduino) envia um sinal elétrico rápido para o pino Trig, fazendo o sensor emitir 8 pulsos de som muito agudos que o ouvido humano não escuta.
-*Reflexão no obstáculo. Essas ondas sonoras viajam pelo ar em linha reta até baterem em algum objeto sólido à frente.
-Captação do eco. O som reflete no objeto, volta para o sensor e é captado pelo receptor, que avisa o microcontrolador através do pino Echo.
-*Cálculo da distância. O sistema mede quanto tempo o som demorou para ir e voltar e divide esse valor por dois, multiplicando o resultado pela velocidade do som no ar (cerca de 340 m/s).
+****Disparo do som. O microcontrolador (como um Arduino) envia um sinal elétrico rápido para o pino Trig, fazendo o sensor emitir 8 pulsos de som muito agudos que o ouvido humano não escuta.
+****Reflexão no obstáculo. Essas ondas sonoras viajam pelo ar em linha reta até baterem em algum objeto sólido à frente.
+****Captação do eco. O som reflete no objeto, volta para o sensor e é captado pelo receptor, que avisa o microcontrolador através do pino Echo.
+Cálculo da distância. O sistema mede quanto tempo o som demorou para ir e voltar e divide esse valor por dois, multiplicando o resultado pela velocidade do som no ar (cerca de 340 m/s).
 
 
