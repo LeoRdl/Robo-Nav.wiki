@@ -1,3 +1,4 @@
 # Montagem do sensor ultrassônico
 
-<img width="1920" height="848" alt="Robô Chappie" src="https://github.com/user-attachments/assets/fd64cf6b-a36b-4504-a8db-749e4a7931d8" />
+<img width="500" height="221" alt="Robô Chappie (1)" src="https://github.com/user-attachments/assets/ad0e4e95-0ccf-40e4-bf40-fe8dbfb2f1b5" />
+
